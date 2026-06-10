@@ -1,0 +1,8 @@
+{
+  "name": "Weather Application",
+  "description": "A responsive weather application featuring real-time weather, 5-day forecasts, city search with autocomplete, favorite cities storage, and Celsius/Fahrenheit conversion.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
